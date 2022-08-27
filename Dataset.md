@@ -8,3 +8,5 @@
 * **Value**: This section is the total value of transactions in the last trading session and is obtained from the sum of the product of the volume of transactions and the price of each transaction.
 * **Volume**: Indicates the total number of shares traded during the trading day of the desired symbol.
 * **Count**: Indicates the number of trades that have been made on the desired symbol during the trading day.
+
+![Slide1](https://user-images.githubusercontent.com/61773811/187046151-986eada9-b01f-427f-af0a-abb58b3df935.PNG)
