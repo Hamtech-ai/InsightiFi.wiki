@@ -1,5 +1,5 @@
 ### Labeling methods
-1. Rolling
+1. Rolling: The first method involved "Rolling" on the price for the next 30 business days. Comparatively, zigzag is a better method of labeling than this.
 1. Zigzag
 
 ### Model selection
