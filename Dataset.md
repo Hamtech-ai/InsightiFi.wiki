@@ -1,3 +1,5 @@
+# Price data
+
 * **Adjusted price**: After the capital increase or cash dividend, the share price theoretically decreases. Therefore, by adjusting the price, the gap created between the prices should be covered.
 
 * **Open**: The first price at which the stock was traded during the trading day.
