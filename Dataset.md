@@ -1,4 +1,4 @@
-# Price data
+# Price features
 
 * **Adjusted price**: After the capital increase or cash dividend, the share price theoretically decreases. Therefore, by adjusting the price, the gap created between the prices should be covered.
 
@@ -12,3 +12,21 @@
 * **Count**: Indicates the number of trades that have been made on the desired symbol during the trading day.
 
 ![Slide1](https://user-images.githubusercontent.com/61773811/187046151-986eada9-b01f-427f-af0a-abb58b3df935.PNG)
+
+# Client types features
+
+# Indicators features
+
+Trend Indicator: Simple Moving Average (SMA)
+Trend Indicator: Exponential Moving Average (EMA)
+Trend Indicator: Moving Average Convergence Divergence (MACD)
+Momentum Indicator: Relative Strength Index (RSI)
+Momentum Indicator: Stochastic Oscillator (SR)
+Volatility Indicator: Bollinger Bands (BB)
+
+# Fundamental features
+
+USD TO IRR
+Financial indexes(TEDPIX)
+Inflation rate in Iran
+China PMI
