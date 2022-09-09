@@ -4,10 +4,10 @@ LightGBM uses leaf-wise tree growth strategy, which effectively finds the leaves
 Leaf-wise trees can sometimes overfit especially with smaller datasets. Limiting the tree depth can help to avoid overfitting. 
 
 The result of the first attempt in using the LightGBM model:
-__Overfitting
+Overfitting
 
 Reasons:
-__The smallness of the dataset
-__Large number of model parameters
+The smallness of the dataset
+Large number of model parameters
 
 
