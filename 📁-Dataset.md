@@ -1,9 +1,9 @@
-# Dataset we used 📁
-https://github.com/Glyphack/pytse-client
+# [Dataset](https://github.com/Glyphack/pytse-client)
 The following three primary reasons led us to choose this library as our ML dataset of the Iranian stock market:
 1. Data is updated daily and non-stop.
 2. Contains valuable data about individual sales and purchases.
 3. Has a history of buying stocks over long periods.
+
 
 # Price features
 
